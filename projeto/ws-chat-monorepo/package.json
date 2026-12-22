@@ -1,0 +1,9 @@
+{
+  "name": "ws-chat-monorepo",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev:server": "yarn workspace @chat/server dev",
+    "dev:client": "yarn workspace @chat/client dev"
+  }
+}
